@@ -1,0 +1,58 @@
+# ============================================================
+# STEA — .gitignore
+# ============================================================
+
+# ─── Environment & Secrets ───────────────────────────────
+.env
+*.env
+.env.local
+.env.production
+
+# ─── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Virtual Environment ─────────────────────────────────
+STEA/
+venv/
+env/
+.venv/
+
+# ─── Testing ─────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.coveragerc
+
+# ─── IDE ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Logs ────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── FAISS / Vector Store ────────────────────────────────
+# These should NEVER be committed (zero-persistence design)
+*.faiss
+*.index
+*.pkl
+*.pickle
+vectors/
+embeddings/
+
+# ─── Node (Frontend) ─────────────────────────────────────
+node_modules/
+dist/
+.vite/

@@ -1,0 +1,344 @@
+/* frontend/src/App.css */
+/* ============================================================
+   STEA Dashboard — Global Styles
+   Professional Corporate Theme
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+/* ── Reset ── */
+*, *::before, *::after {
+  margin     : 0;
+  padding    : 0;
+  box-sizing : border-box;
+}
+
+/* ── CSS Variables ── */
+:root {
+  --navy-dark   : #0f1642;
+  --navy        : #1a2472;
+  --navy-light  : #2d3a8c;
+  --blue        : #1565C0;
+  --light-blue  : #00AEEF;
+  --accent      : #00D4FF;
+  --white       : #FFFFFF;
+  --off-white   : #F4F7FC;
+  --gray-light  : #E8EDF5;
+  --gray        : #8892A4;
+  --dark        : #0D1117;
+  --success     : #00C853;
+  --warning     : #FFB300;
+  --danger      : #F44336;
+  --card-shadow : 0 2px 12px rgba(0,0,0,0.08);
+  --font-main   : 'IBM Plex Sans', sans-serif;
+  --font-mono   : 'IBM Plex Mono', monospace;
+}
+
+body {
+  font-family : var(--font-main);
+  background  : var(--off-white);
+  color       : var(--dark);
+  min-height  : 100vh;
+}
+
+/* ── App Layout ── */
+.app {
+  display        : flex;
+  flex-direction : column;
+  min-height     : 100vh;
+}
+
+/* ── Header ── */
+.header {
+  background     : linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-light) 100%);
+  padding        : 0 2rem;
+  box-shadow     : 0 4px 20px rgba(0,0,0,0.3);
+  position       : sticky;
+  top            : 0;
+  z-index        : 100;
+  width          : 100%;
+}
+
+.header-top {
+  display        : flex;
+  align-items    : center;
+  justify-content: space-between;
+  height         : 64px;
+  border-bottom  : 1px solid rgba(255,255,255,0.1);
+}
+
+.header-brand {
+  display        : flex;
+  align-items    : center;
+  gap            : 0.75rem;
+}
+
+.header-brand-icon {
+  font-size      : 1.5rem;
+}
+
+.header-brand-text {
+  display        : flex;
+  flex-direction : column;
+}
+
+.header-brand-title {
+  font-size      : 1rem;
+  font-weight    : 700;
+  color          : var(--white);
+  letter-spacing : 0.3px;
+  line-height    : 1.2;
+}
+
+.header-brand-sub {
+  font-size      : 0.7rem;
+  color          : var(--light-blue);
+  font-weight    : 400;
+  letter-spacing : 1px;
+  text-transform : uppercase;
+}
+
+.header-status {
+  display        : flex;
+  align-items    : center;
+  gap            : 1.5rem;
+}
+
+.header-stat {
+  display        : flex;
+  flex-direction : column;
+  align-items    : center;
+  gap            : 2px;
+}
+
+.header-stat-value {
+  font-size      : 0.9rem;
+  font-weight    : 700;
+  color          : var(--white);
+  font-family    : var(--font-mono);
+}
+
+.header-stat-label {
+  font-size      : 0.62rem;
+  color          : rgba(255,255,255,0.5);
+  text-transform : uppercase;
+  letter-spacing : 0.5px;
+}
+
+.header-stat-divider {
+  width          : 1px;
+  height         : 28px;
+  background     : rgba(255,255,255,0.15);
+}
+
+/* ── Nav Tabs ── */
+.header-nav {
+  display        : flex;
+  gap            : 0;
+  height         : 42px;
+  align-items    : flex-end;
+}
+
+.nav-tab {
+  padding        : 0.5rem 1.5rem;
+  color          : rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-size      : 0.82rem;
+  font-weight    : 500;
+  border-bottom  : 2px solid transparent;
+  transition     : all 0.2s;
+  letter-spacing : 0.3px;
+  cursor         : pointer;
+}
+
+.nav-tab:hover {
+  color          : var(--white);
+  border-bottom-color: rgba(255,255,255,0.3);
+}
+
+.nav-tab.active {
+  color          : var(--light-blue);
+  border-bottom-color: var(--light-blue);
+  font-weight    : 600;
+}
+
+/* ── Footer ── */
+.footer {
+  background     : var(--navy-dark);
+  padding        : 0.75rem 2rem;
+  display        : flex;
+  align-items    : center;
+  justify-content: space-between;
+  margin-top     : auto;
+}
+
+.footer-left {
+  font-size      : 0.75rem;
+  color          : rgba(255,255,255,0.5);
+  font-weight    : 400;
+}
+
+.footer-left span {
+  color          : var(--light-blue);
+  font-weight    : 600;
+}
+
+.footer-right {
+  font-size      : 0.85rem;
+  font-weight    : 700;
+  color          : var(--white);
+  letter-spacing : 1px;
+}
+
+/* ── Main Content ── */
+.main-content {
+  flex           : 1;
+  padding        : 1.5rem 2rem;
+  width          : 100%;
+}
+
+/* ── Page Title ── */
+.page-title {
+  font-size      : 1.1rem;
+  font-weight    : 700;
+  color          : var(--navy);
+  margin-bottom  : 1.25rem;
+  display        : flex;
+  align-items    : center;
+  gap            : 0.5rem;
+  padding-bottom : 0.75rem;
+  border-bottom  : 2px solid var(--gray-light);
+}
+
+/* ── Cards ── */
+.card {
+  background     : var(--white);
+  border-radius  : 8px;
+  box-shadow     : var(--card-shadow);
+  overflow       : hidden;
+}
+
+/* ── Status Pills ── */
+.pill {
+  display        : inline-block;
+  padding        : 0.2rem 0.65rem;
+  border-radius  : 4px;
+  font-size      : 0.72rem;
+  font-weight    : 600;
+  letter-spacing : 0.3px;
+}
+
+.pill-green  { background: #E8F5E9; color: #1B5E20; }
+.pill-blue   { background: #E3F2FD; color: #0D47A1; }
+.pill-yellow { background: #FFF8E1; color: #E65100; }
+.pill-red    { background: #FFEBEE; color: #B71C1C; }
+.pill-gray   { background: #F5F5F5; color: #424242; }
+.pill-cyan   { background: #E0F7FA; color: #006064; }
+
+/* ── Buttons ── */
+.btn {
+  padding        : 0.45rem 1.1rem;
+  border-radius  : 4px;
+  border         : none;
+  cursor         : pointer;
+  font-size      : 0.8rem;
+  font-weight    : 600;
+  font-family    : var(--font-main);
+  transition     : all 0.2s;
+  letter-spacing : 0.3px;
+}
+
+.btn-primary {
+  background     : var(--light-blue);
+  color          : var(--white);
+}
+.btn-primary:hover  { background: var(--blue); }
+
+.btn-danger {
+  background     : var(--danger);
+  color          : var(--white);
+}
+.btn-danger:hover   { opacity: 0.85; }
+
+.btn-outline {
+  background     : transparent;
+  color          : var(--light-blue);
+  border         : 1.5px solid var(--light-blue);
+}
+.btn-outline:hover  { background: var(--light-blue); color: var(--white); }
+
+.btn-navy {
+  background     : var(--navy);
+  color          : var(--white);
+}
+.btn-navy:hover     { background: var(--navy-dark); }
+
+/* ── Table ── */
+.data-table {
+  width          : 100%;
+  border-collapse: collapse;
+  font-size      : 0.82rem;
+}
+
+.data-table th {
+  background     : var(--navy);
+  color          : var(--white);
+  padding        : 0.75rem 1rem;
+  text-align     : left;
+  font-weight    : 600;
+  font-size      : 0.78rem;
+  letter-spacing : 0.5px;
+  text-transform : uppercase;
+  white-space    : nowrap;
+}
+
+.data-table td {
+  padding        : 0.7rem 1rem;
+  border-bottom  : 1px solid var(--gray-light);
+  color          : var(--dark);
+  vertical-align : middle;
+}
+
+.data-table tr:hover td {
+  background     : #EBF5FB;
+  cursor         : pointer;
+}
+
+.data-table tr:last-child td {
+  border-bottom  : none;
+}
+
+/* ── Grid ── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+
+/* ── Loading & Empty ── */
+.loading, .empty-state {
+  text-align     : center;
+  padding        : 3rem;
+  color          : var(--gray);
+}
+
+.loading-spinner {
+  width          : 32px;
+  height         : 32px;
+  border         : 3px solid var(--gray-light);
+  border-top     : 3px solid var(--light-blue);
+  border-radius  : 50%;
+  animation      : spin 0.8s linear infinite;
+  margin         : 0 auto 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main-content  { padding: 1rem; }
+  .grid-2        { grid-template-columns: 1fr; }
+  .grid-3        { grid-template-columns: 1fr; }
+  .grid-4        { grid-template-columns: 1fr 1fr; }
+  .header-status { display: none; }
+}
