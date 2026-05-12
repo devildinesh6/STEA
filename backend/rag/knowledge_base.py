@@ -228,10 +228,10 @@ class KnowledgeBase:
                         continue
 
                     formatted_text = f"""
-RESOLVED TICKET: {title}
-Category: {category}
-Description: {description}
-Resolution: {resolution}
+                        RESOLVED TICKET: {title}
+                        Category: {category}
+                        Description: {description}
+                        Resolution: {resolution}
                     """.strip()
 
                     texts.append(formatted_text)
@@ -380,7 +380,7 @@ Resolution: {resolution}
                 headers = self.headers,
                 params  = {
                     "sysparm_query"  : query,
-                    "sysparm_limit"  : 7,
+                    "sysparm_limit"  : 100,
                     "sysparm_fields" : (
                         "sys_id,short_description,"
                         "text,kb_category"
