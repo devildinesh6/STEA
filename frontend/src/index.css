@@ -1,16 +1,31 @@
 /* frontend/src/index.css */
-*, *::before, *::after {
-  box-sizing: border-box;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  
+  --color-google-blue: #1a73e8;
+  --color-google-red: #d93025;
+  --color-google-yellow: #f9ab00;
+  --color-google-green: #1e8e3e;
 }
 
 body {
-  margin  : 0;
-  padding : 0;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #f8f9fa;
+  color: #1f1f1f;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
 
 #root {
-  width         : 100%;
-  min-height    : 100vh;
-  display       : flex;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
   flex-direction: column;
 }
